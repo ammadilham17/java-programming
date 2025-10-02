@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"name": "17_XRPL",
+			"path": ".."
+		},
+		{
+			"path": "../../EKSTRAKULIKULER"
+		}
+	],
+	"settings": {
+		"java.debug.settings.onBuildFailureProceed": true
+	}
+}

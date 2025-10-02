@@ -1,0 +1,13 @@
+public class operator_assignmentLat6 {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 8;
+        int c = 6;
+        int d = 15;
+
+        System.out.println("nilai a: " + a++);
+        System.out.println("nilai b: " + ++b);
+        System.out.println("nilai a: " + c--);
+        System.out.println("nilai a: " + --d);
+    }
+}

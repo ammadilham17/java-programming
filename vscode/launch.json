@@ -1,0 +1,147 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "coba3",
+            "request": "launch",
+            "mainClass": "coba3",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "volumeTabung",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.volumeTabung",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "operatorAritmatika_3",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.operatorAritmatika_3",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "operatorAritmatik_3",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.operatorAritmatik_3",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "operatorAritmatika_2",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.operatorAritmatika_2",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "operatorAritmatika_1",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.operatorAritmatika_1",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "operatorAritmatika",
+            "request": "launch",
+            "mainClass": "operator_pemrograman.operatorAritmatika",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas",
+            "request": "launch",
+            "mainClass": "tugas",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas4_",
+            "request": "launch",
+            "mainClass": "tugas4_",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas4",
+            "request": "launch",
+            "mainClass": "tugas4",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas3",
+            "request": "launch",
+            "mainClass": "tugas3",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas2",
+            "request": "launch",
+            "mainClass": "tugas2",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas1",
+            "request": "launch",
+            "mainClass": "tugas1",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tipedata",
+            "request": "launch",
+            "mainClass": "tipedata",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "name": "Launch Chrome",
+            "request": "launch",
+            "type": "chrome",
+            "url": "http://localhost:8080",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "name": "Attach to Chrome",
+            "port": 9222,
+            "request": "attach",
+            "type": "chrome",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "hello",
+            "request": "launch",
+            "mainClass": "JavaFundamental.hello",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas_1",
+            "request": "launch",
+            "mainClass": "JavaFundamental.tugas_1",
+            "projectName": "17_XRPL_a35c1b56"
+        },
+        {
+            "type": "java",
+            "name": "tugas_2",
+            "request": "launch",
+            "mainClass": "JavaFundamental.tugas_2",
+            "projectName": "17_XRPL_a35c1b56"
+        }
+    ]
+}
